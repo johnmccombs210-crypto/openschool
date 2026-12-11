@@ -1,0 +1,12 @@
+{
+  "name": "opennow-web",
+  "private": true,
+  "workspaces": ["client"],
+  "scripts": {
+    "dev": "npm run dev --workspace @opennow/client",
+    "dev:client": "npm run dev --workspace @opennow/client",
+    "typecheck": "npm run typecheck --workspace @opennow/client",
+    "build": "npm run build --workspace @opennow/client",
+    "test": "npm run test --workspace @opennow/client"
+  }
+}
